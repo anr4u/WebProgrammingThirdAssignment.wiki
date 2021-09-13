@@ -14,4 +14,8 @@
 ![Screenshot (326)](https://user-images.githubusercontent.com/85716175/133032856-c4db0ca4-5f26-4493-a608-5232b7b05ab2.png)
 
 ### Output for Question #1
+![Screenshot (327)](https://user-images.githubusercontent.com/85716175/133033087-c2321a51-4671-4847-8906-c8a254a1811d.png)
+
+### Question #2 html code
+
 
