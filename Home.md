@@ -22,6 +22,13 @@
 ![Screenshot (331)](https://user-images.githubusercontent.com/85716175/133033435-4ab90ad8-1bd4-4abc-bb27-f43c3077fc06.png)
 
 ### Question #3 CSS code
+![Screenshot (332)](https://user-images.githubusercontent.com/85716175/133033647-f5c9cd84-b11c-4018-b293-5202ef888247.png)
+![Screenshot (333)](https://user-images.githubusercontent.com/85716175/133033650-f303374d-a3be-41d9-97cc-8dc8a9f84dbc.png)
+![Screenshot (334)](https://user-images.githubusercontent.com/85716175/133033651-2d6075c2-9cd7-456e-bd67-e037ebad9f67.png)
+![Screenshot (335)](https://user-images.githubusercontent.com/85716175/133033652-75bd994d-98f4-4d8b-863f-1be2c6afc99f.png)
+![Screenshot (336)](https://user-images.githubusercontent.com/85716175/133033654-379f6d9a-230d-44d9-a77e-0ee6237afb9a.png)
+
+### Output for Question #2
 
 
 
