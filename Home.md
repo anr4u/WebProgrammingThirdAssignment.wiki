@@ -29,7 +29,10 @@
 ![Screenshot (336)](https://user-images.githubusercontent.com/85716175/133033654-379f6d9a-230d-44d9-a77e-0ee6237afb9a.png)
 
 ### Output for Question #2
-![Screenshot (337)](https://user-images.githubusercontent.com/85716175/133033926-2bcf662c-492b-48f0-9783-459b325f4f0a.png)
+
+![](https://github.com/anr4u/WebProgrammingThirdAssignment/blob/fa0f0cc7f8125e5f09733707ca0b334e072b035f/Screenshot%20(338).png)
+![](https://github.com/anr4u/WebProgrammingThirdAssignment/blob/fa0f0cc7f8125e5f09733707ca0b334e072b035f/Screenshot%20(339).png)
+
 
 Execution video link
 https://user-images.githubusercontent.com/85716175/133034702-a61fb481-01c3-44ee-b198-20c12f64f65d.mp4
