@@ -1,4 +1,4 @@
-__# Amarnath reddy Tatireddy
+# Amarnath reddy Tatireddy
 # Student ID:16314179
 ### Question #1 html code
 ![Screenshot (345)](https://user-images.githubusercontent.com/85716175/133959051-c95ddc58-aa94-4da5-aed4-730bfe17a442.png)
@@ -31,6 +31,7 @@ __# Amarnath reddy Tatireddy
 
 
 ### Output for Question #2
+![Screenshot (357)](https://user-images.githubusercontent.com/85716175/133960481-70b2c378-ae7c-45ea-8cf7-c51668c22852.png)
 
 
 
