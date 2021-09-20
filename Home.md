@@ -12,12 +12,14 @@ __# Amarnath reddy Tatireddy
 
 
 ### Output for Question #1
-
+![Screenshot (348)](https://user-images.githubusercontent.com/85716175/133959795-4224f276-e0a5-4f53-83e1-0b16a57986f7.png)
+![Screenshot (349)](https://user-images.githubusercontent.com/85716175/133959797-0e1a288c-3f77-4e97-9731-f807c6c38fa3.png)
+![Screenshot (350)](https://user-images.githubusercontent.com/85716175/133959798-8a0bf0c7-071c-4697-9fa0-3db37ead8121.png)
 
 ### Question #2 html code
 
 
-### Question #3 CSS code
+### Question #2 CSS code
 
 
 ### Output for Question #2
