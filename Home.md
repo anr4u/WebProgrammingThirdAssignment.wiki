@@ -21,7 +21,10 @@ __# Amarnath reddy Tatireddy
 
 
 ### Question #2 CSS code
-![Screenshot (352)](https://user-images.githubusercontent.com/85716175/133959885-38e32846-5886-445a-a57b-eaf7258276ab.png)
+![Screenshot (352)](https://user-images.githubusercontent.com/85716175/133960087-f6f113c9-c946-400d-a39f-da360e2826cb.png)
+![Screenshot (353)](https://user-images.githubusercontent.com/85716175/133960089-51f10474-c91c-4ba4-9d54-388fed535604.png)
+
+### Question #2 JQuery JS code
 
 
 ### Output for Question #2
