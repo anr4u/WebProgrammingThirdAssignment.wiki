@@ -17,6 +17,7 @@ __# Amarnath reddy Tatireddy
 ![Screenshot (350)](https://user-images.githubusercontent.com/85716175/133959798-8a0bf0c7-071c-4697-9fa0-3db37ead8121.png)
 
 ### Question #2 html code
+![Screenshot (351)](https://user-images.githubusercontent.com/85716175/133959885-38e32846-5886-445a-a57b-eaf7258276ab.png)
 
 
 ### Question #2 CSS code
