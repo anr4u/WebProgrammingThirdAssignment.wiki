@@ -21,6 +21,7 @@ __# Amarnath reddy Tatireddy
 
 
 ### Question #2 CSS code
+![Screenshot (352)](https://user-images.githubusercontent.com/85716175/133959885-38e32846-5886-445a-a57b-eaf7258276ab.png)
 
 
 ### Output for Question #2
