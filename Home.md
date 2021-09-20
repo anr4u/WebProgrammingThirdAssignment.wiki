@@ -24,7 +24,8 @@ __# Amarnath reddy Tatireddy
 ![Screenshot (352)](https://user-images.githubusercontent.com/85716175/133960087-f6f113c9-c946-400d-a39f-da360e2826cb.png)
 ![Screenshot (353)](https://user-images.githubusercontent.com/85716175/133960089-51f10474-c91c-4ba4-9d54-388fed535604.png)
 
-### Question #2 JQuery JS code
+### Question #2 JS code
+![Screenshot (354)](https://user-images.githubusercontent.com/85716175/133960190-9dbe62f8-0e80-47dd-b143-d9d7f3dccab7.png)
 
 
 ### Output for Question #2
