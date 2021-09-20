@@ -4,12 +4,11 @@ __# Amarnath reddy Tatireddy
 ![Screenshot (345)](https://user-images.githubusercontent.com/85716175/133959051-c95ddc58-aa94-4da5-aed4-730bfe17a442.png)
 
 ### Question #1 CSS code
+![Screenshot (346)](https://user-images.githubusercontent.com/85716175/133959470-bccbf089-a7ba-470a-bdf3-6a3e67879a29.png)
 
 
 ### Question #1 JS code
-![Screenshot (324)](https://user-images.githubusercontent.com/85716175/133032853-683386ea-48db-4e3d-90a1-6140e6a48d71.png)
-![Screenshot (325)](https://user-images.githubusercontent.com/85716175/133032855-b8795fa6-fab9-4e0a-8baa-7df770e7ac11.png)
-![Screenshot (326)](https://user-images.githubusercontent.com/85716175/133032856-c4db0ca4-5f26-4493-a608-5232b7b05ab2.png)
+
 
 ### Output for Question #1
 ![Screenshot (327)](https://user-images.githubusercontent.com/85716175/133033087-c2321a51-4671-4847-8906-c8a254a1811d.png)
