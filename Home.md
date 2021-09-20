@@ -26,6 +26,8 @@ __# Amarnath reddy Tatireddy
 
 ### Question #2 JS code
 ![Screenshot (354)](https://user-images.githubusercontent.com/85716175/133960190-9dbe62f8-0e80-47dd-b143-d9d7f3dccab7.png)
+![Screenshot (355)](https://user-images.githubusercontent.com/85716175/133960325-66c1de33-32bc-4d6f-adba-7cdb0e9974bc.png)
+![Screenshot (356)](https://user-images.githubusercontent.com/85716175/133960327-392c7ec5-d1ea-4de1-92ec-ec34d0ea7e4f.png)
 
 
 ### Output for Question #2
